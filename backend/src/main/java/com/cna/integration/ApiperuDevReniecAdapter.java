@@ -36,8 +36,8 @@ public class ApiperuDevReniecAdapter implements ReniecService {
     private final boolean tokenConfigured;
 
     public ApiperuDevReniecAdapter(
-            @Value("${reniec.api.url}") String apiUrl,
-            @Value("${reniec.api.token}") String apiToken) {
+            @Value("${reniec.api.url:https://dniruc.apiperu.dev/api/dni}") String apiUrl,
+            @Value("${reniec.api.token:}") String apiToken) {
         this.tokenConfigured = apiToken != null && !apiToken.isBlank()
                 && !apiToken.startsWith("apis-token-placeholder");
         this.webClient = WebClient.builder()

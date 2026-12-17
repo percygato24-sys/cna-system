@@ -39,8 +39,8 @@ public class ApisNetPeReniecAdapter implements ReniecService {
     private final boolean tokenConfigured;
 
     public ApisNetPeReniecAdapter(
-            @Value("${reniec.api.url}") String apiUrl,
-            @Value("${reniec.api.token}") String apiToken) {
+            @Value("${reniec.api.url:https://api.apis.net.pe/v2/dni}") String apiUrl,
+            @Value("${reniec.api.token:apis-token-placeholder}") String apiToken) {
         this.apiToken = apiToken;
         this.tokenConfigured = !apiToken.startsWith("apis-token-placeholder");
         this.webClient = WebClient.builder()
