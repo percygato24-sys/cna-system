@@ -1,0 +1,1 @@
+{"error":"El servicio RENIEC no está configurado. Configure RENIEC_API_URL y RENIEC_API_TOKEN en las variables de entorno."}

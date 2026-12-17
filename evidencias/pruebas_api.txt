@@ -1,0 +1,21 @@
+﻿OK 1 login admin -> rol SUPER_ADMIN
+OK 2 auth/me -> admin / SUPER_ADMIN
+OK 3 dashboard -> postulantes=0 programas=5 pendientes=0 confirmadas=0
+OK 4 programas actualizados UTF-8 -> ComputaciÃÂ³n e InformÃÂ¡tica | AdministraciÃÂ³n de Empresas | EnfermerÃÂ­a TÃÂ©cnica | Contabilidad | MecÃÂ¡nica Automotriz
+OK 5 convocatoria -> Convocatoria CNA 2026-I (CNA-2024-I)
+AVISO 6 RENIEC estado=500 
+OK 7 inscripciÃ³n registrada -> cÃ³digo CNA-2026-648053 / programa ComputaciÃÂ³n e InformÃÂ¡tica / estado PENDIENTE
+OK 8 duplicado rechazado (409) -> 
+OK 9 validaciÃ³n DNI 400 -> 
+OK 10 consulta pÃºblica -> Rosa MarÃÂ­a Quispe Torres / ComputaciÃÂ³n e InformÃÂ¡tica / Convocatoria CNA 2026-I
+OK 11 bÃºsqueda por DNI -> encontrados 1 / primer estado PENDIENTE
+OK 12 ediciÃ³n -> Rosa MarÃÂ­a Edith / celular 987650001
+OK 13 estado -> CONFIRMADA
+OK 14 dashboard tras cambios -> postulantes=1 hoy=1 confirmadas=1
+OK 15 por-programa -> ComputaciÃÂ³n e InformÃÂ¡tica:1, AdministraciÃÂ³n de Empresas:0, EnfermerÃÂ­a TÃÂ©cnica:0, Contabilidad:0, MecÃÂ¡nica Automotriz:0
+OK 15 auditorÃ­a -> PUBLICO/CREATE, admin/UPDATE
+OK 16 exportaciones -> xlsx 3822 bytes / pdf 1535 bytes
+OK 17 usuario creado -> secretaria.cna rol ADMIN
+OK 17 usuario desactivado -> estado INACTIVO
+OK 17 login de cuenta inactiva rechazado (401)
+OK 18 dashboard sin token rechazado (403)

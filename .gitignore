@@ -1,0 +1,31 @@
+# ── Backend ───────────────────────────────────────────────
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.log.err
+
+# ── Frontend ──────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# ── Credenciales y secretos ───────────────────────────────
+# run-backend-local.cmd tiene credenciales en texto plano
+run-backend-local.cmd
+frontend/.env.local
+backend/.env.local
+.env
+
+# ── Sistema ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml

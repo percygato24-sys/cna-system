@@ -1,0 +1,37 @@
+{
+  "programas": [
+    {
+      "clave": "Computaci",
+      "nombre": "Computación e Informática",
+      "descripcion": "Forma profesionales técnicos en desarrollo de software, redes y sistemas de información. Aprende programación, bases de datos y tecnologías web."
+    },
+    {
+      "clave": "Administraci",
+      "nombre": "Administración de Empresas",
+      "descripcion": "Desarrolla habilidades en gestión empresarial, recursos humanos, marketing y finanzas. Prepárate para liderar organizaciones con éxito."
+    },
+    {
+      "clave": "Enfermer",
+      "nombre": "Enfermería Técnica",
+      "descripcion": "Formación en atención sanitaria, cuidados de pacientes y procedimientos médicos básicos. Contribuye a la salud de tu comunidad."
+    },
+    {
+      "clave": "Contabilidad",
+      "nombre": "Contabilidad",
+      "descripcion": "Especialización en registros contables, tributación, auditoría y gestión financiera. Domina las finanzas con precisión y ética profesional."
+    },
+    {
+      "clave": "Mec",
+      "nombre": "Mecánica Automotriz",
+      "descripcion": "Diagnóstico, mantenimiento y reparación de vehículos modernos. Trabaja con tecnología automotriz de última generación."
+    }
+  ],
+  "convocatoria": {
+    "nombre": "Convocatoria CNA 2026-I",
+    "descripcion": "Primera convocatoria del Centro de Nivelación Académica para el semestre 2026-I"
+  },
+  "postulante": {
+    "nombres": "Rosa María",
+    "apellidos": "Quispe Torres"
+  }
+}
