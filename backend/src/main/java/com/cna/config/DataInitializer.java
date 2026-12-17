@@ -27,9 +27,14 @@ public class DataInitializer implements CommandLineRunner {
 
     @Override
     public void run(String... args) {
-        initAdmin();
-        initProgramas();
-        initConvocatoria();
+        try {
+            initAdmin();
+            initProgramas();
+            initConvocatoria();
+        } catch (Exception e) {
+            log.warn("⚠️ DataInitializer falló (MongoDB no disponible aún): {}", e.getMessage());
+            log.warn("   El sistema seguirá funcionando. Los datos se crearán en el primer acceso.");
+        }
     }
 
     private void initAdmin() {
